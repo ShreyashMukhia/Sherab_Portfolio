@@ -1,0 +1,109 @@
+{
+  "theme": "light",
+  "archetype": "4 (Swiss & High-Contrast)",
+  "vibe": "Modern minimal — clean, lots of whitespace. High-end editorial feel.",
+  "colors": {
+    "background": "#FFFFFF",
+    "foreground": "#0A0A0A",
+    "surface": "#F5F5F5",
+    "surface_foreground": "#0A0A0A",
+    "primary": "#E63946",
+    "primary_foreground": "#FFFFFF",
+    "border": "#E5E5E5",
+    "muted": "#8A8A8A"
+  },
+  "typography": {
+    "import_instructions": "Import 'Outfit' (weights 300, 400, 700, 900) and 'Manrope' (weights 400, 500, 600) from Google Fonts in index.css.",
+    "headings": {
+      "font_family": "'Outfit', sans-serif",
+      "style": "tracking-tight",
+      "h1": "text-5xl sm:text-6xl md:text-7xl font-black uppercase tracking-tighter leading-none",
+      "h2": "text-3xl sm:text-4xl md:text-5xl font-bold uppercase tracking-tight",
+      "h3": "text-xl sm:text-2xl font-semibold tracking-tight",
+      "h4": "text-lg sm:text-xl font-medium tracking-tight"
+    },
+    "body": {
+      "font_family": "'Manrope', sans-serif",
+      "base": "text-base md:text-lg leading-relaxed text-foreground/80",
+      "small": "text-sm tracking-wide uppercase font-semibold text-muted"
+    }
+  },
+  "spacing_and_layout": {
+    "container_padding": "px-6 md:px-12 lg:px-24",
+    "section_spacing": "py-24 md:py-32",
+    "grid_strategy": "The 'Bento' Grid Mode A (Tetris Grid) with wide gaps (gap-8 to gap-12). High asymmetry. Do not perfectly center text; align left for tension.",
+    "general_rules": "Generous spacing philosophy. Use p-8 or p-12 for cards. Maintain empty negative space to enforce the 'clean and minimal' aesthetic."
+  },
+  "components": {
+    "hero": {
+      "layout": "Asymmetrical 2-column. Left: Massive 'ALEX CARTER', overline 'FORWARD', and a short bio. Right: Large hero image spanning full height of the section.",
+      "interactions": "Fade up text on load. Image has a subtle parallax or scale-in effect."
+    },
+    "education": {
+      "layout": "Minimalist vertical timeline. Left column: Years (e.g., 2018 - 2022). Right column: Degree, Institution, and brief description. No boxes, just a 1px left border.",
+      "style": "High typographic contrast. Years in muted gray, Degrees in bold black."
+    },
+    "clubs": {
+      "layout": "Horizontal scrolling section or a Bento grid. Each card represents a club.",
+      "style": "Flat background (surface color), no shadows. 1px solid border on hover. Include club logo, duration, and key stats.",
+      "shadcn_usage": "Custom divs/HTML for the grid. Do not use standard Shadcn Card components if they force shadows."
+    },
+    "highlights": {
+      "layout": "Masonry-style grid mixing video placeholders and image galleries.",
+      "style": "Images and videos should have sharp corners (rounded-none or max rounded-sm). Hovering on media reveals caption overlay with black/50 backdrop."
+    },
+    "contact": {
+      "layout": "2-column layout. Left: Massive 'LET'S TALK' text and direct links (email, social). Right: Working contact form.",
+      "shadcn_usage": "Use Shadcn Form, Input, Textarea, and Button. Customize Button to be square (rounded-none), primary color, with black text on hover."
+    }
+  },
+  "motion_and_interactions": {
+    "hover_states": "Buttons and links should have a clear, crisp color transition (e.g., bg-primary to bg-foreground). Text color must remain accessible.",
+    "scroll_animations": "Use framer-motion for simple 'fade up and in' (y: 20, opacity: 0 -> 1) on scroll for all section headers and cards.",
+    "accessibility": "Respect prefers-reduced-motion. Ensure focus rings are visible (focus:ring-2 focus:ring-primary)."
+  },
+  "icons": {
+    "library": "lucide-react",
+    "usage": "Use sparingly. Minimal line icons for contact methods and play buttons on videos."
+  },
+  "media": {
+    "hero_image": {
+      "url": "https://images.pexels.com/photos/20615473/pexels-photo-20615473.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Hero portrait of athlete (basketball used as proxy for striking athletic stance), place on the right side."
+    },
+    "action_shots": [
+      {
+        "url": "https://images.pexels.com/photos/35167538/pexels-photo-35167538.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Dynamic soccer action shot for the Highlights section."
+      },
+      {
+        "url": "https://images.pexels.com/photos/159594/soccer-football-player-sport-159594.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Intense outdoor soccer game for the Highlights gallery."
+      }
+    ],
+    "stadium_backgrounds": [
+      {
+        "url": "https://images.pexels.com/photos/14460275/pexels-photo-14460275.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Night soccer game stadium with lights, use as a subtle background or standalone visual break."
+      },
+      {
+        "url": "https://images.pexels.com/photos/1657324/pexels-photo-1657324.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Wide-angle stadium match at sunset, great for an atmospheric section divider."
+      }
+    ],
+    "club_logos": [
+      {
+        "url": "https://images.pexels.com/photos/34700063/pexels-photo-34700063.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Juventus Academy logo proxy for Clubs section."
+      },
+      {
+        "url": "https://images.pexels.com/photos/10095903/pexels-photo-10095903.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Embroidered Real Madrid logo proxy for Clubs section."
+      }
+    ],
+    "video_placeholders": "Use standard HTML5 <video> elements with 'controls' and 'poster' attributes (use action_shots as posters), or embed generic YouTube/Vimeo sports iframes for highlights."
+  },
+  "testing": {
+    "data_testid_rules": "All interactive elements (buttons, links, form inputs) MUST have a data-testid attribute. Example: data-testid='contact-submit-button'."
+  }
+}
