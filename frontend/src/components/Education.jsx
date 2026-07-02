@@ -10,9 +10,9 @@ export const Education = () => {
       className="px-6 md:px-12 lg:px-24 py-24 md:py-32 bg-white"
     >
       <SectionHeader
-        eyebrow="01 / Education"
-        title="The Classroom Behind The Game"
-        description="From early academy scholarships to a degree in sports science — the academic backbone that supports performance on the pitch."
+        eyebrow="01 / Education & Training"
+        title="Learning On & Off The Pitch"
+        description="Balancing school with the daily grind of academy training — the foundations that shape a young footballer."
         testId="education-header"
       />
 

@@ -4,16 +4,16 @@ export const PLAYER = {
   position: "Forward",
   number: "9",
   tagline:
-    "A clinical forward with a relentless work ethic — built in the hills of Darjeeling, refined on the pitch.",
-  bio: "Years competing across academies and clubs. Known for off-ball movement, first-touch finishing and pace down the channels. Currently plying his trade at Kickstart FC.",
+    "A young forward built in the hills of Darjeeling — sharp on the ball, quick between the cones, and hungry for the next level.",
+  bio: "A rising academy player currently training with Kickstart FC. Known for close control, agility, and a natural instinct in front of goal.",
   stats: [
-    { label: "Appearances", value: "182" },
-    { label: "Goals", value: "94" },
-    { label: "Assists", value: "47" },
-    { label: "Trophies", value: "06" },
+    { label: "Years playing", value: "05" },
+    { label: "Current Club", value: "KFC" },
+    { label: "Position", value: "FWD" },
+    { label: "Jersey", value: "09" },
   ],
   heroImage:
-    "https://images.unsplash.com/photo-1551958219-acbc608c6377?auto=format&fit=crop&w=1200&q=80",
+    "https://customer-assets.emergentagent.com/job_football-highlights-15/artifacts/dolzm2gl_b18fbb5d-79d9-47f6-a03e-a70185349765.jpg",
   contact: {
     email: "sherabtamang@gmail.com",
     phone: "+91 8250994365",
@@ -28,52 +28,52 @@ export const PLAYER = {
 
 export const EDUCATION = [
   {
-    years: "2022 — 2024",
-    degree: "BSc in Sports Science",
-    institution: "Loughborough University",
+    years: "Present",
+    degree: "Football Development Programme",
+    institution: "Kickstart FC Academy",
     description:
-      "Focused on biomechanics, performance analysis and sports nutrition. Captain of the university 1st XI.",
+      "Full-time training with Kickstart FC — daily technical sessions, small-sided games and match play in Bengaluru.",
   },
   {
-    years: "2020 — 2022",
-    degree: "BTEC Level 3 — Football & Education",
-    institution: "Manchester Football Academy",
+    years: "Ongoing",
+    degree: "Middle School",
+    institution: "Local School, Karnataka",
     description:
-      "Full-time scholarship combining matchplay with academic study. Reached EFL Youth Cup quarter-finals.",
+      "Balancing academics alongside football training. Strong focus on discipline, teamwork and consistency.",
   },
   {
-    years: "2016 — 2020",
-    degree: "Secondary Education — A-Levels",
-    institution: "St. George's College",
+    years: "Early years",
+    degree: "Grassroots Football",
+    institution: "Darjeeling, West Bengal",
     description:
-      "A-Levels in PE, Biology and Mathematics. School team top-scorer for three consecutive seasons.",
+      "Where it all began — playing on the hillsides of Darjeeling and being introduced to the game.",
   },
 ];
 
 export const CLUBS = [
   {
     name: "Kickstart FC",
-    role: "First Team — Forward",
-    period: "2023 — Present",
+    role: "Academy — Forward",
+    period: "Present",
     location: "Bengaluru, Karnataka",
     stats: "Current Club",
-    note: "Currently leading the line for Kickstart FC in the I-League 2 / Bangalore Super Division.",
+    note: "Currently training and playing at Kickstart FC's youth setup in Bengaluru.",
   },
   {
     name: "Falcon FC",
-    role: "Senior Squad",
-    period: "2021 — 2023",
+    role: "Youth Squad",
+    period: "Previously",
     location: "West Bengal, India",
-    stats: "Senior Team",
-    note: "Broke into the senior side and became a consistent goal-threat during the CFL campaigns.",
+    stats: "Youth",
+    note: "Developed his game with Falcon FC before moving on to Kickstart.",
   },
   {
     name: "Darjeeling Football Association",
-    role: "Youth & Development",
-    period: "2017 — 2021",
+    role: "Grassroots",
+    period: "Early years",
     location: "Darjeeling, West Bengal",
     stats: "Where it started",
-    note: "Grassroots and youth development — representing the district across state-level competitions.",
+    note: "First steps in organised football — representing the district at grassroots level.",
   },
 ];
 
@@ -103,28 +103,28 @@ export const HIGHLIGHTS = {
   ],
   images: [
     {
+      url: "https://customer-assets.emergentagent.com/job_football-highlights-15/artifacts/dolzm2gl_b18fbb5d-79d9-47f6-a03e-a70185349765.jpg",
+      caption: "Cone drills — Kickstart FC training",
+    },
+    {
       url: "https://images.pexels.com/photos/159594/soccer-football-player-sport-159594.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      caption: "Match day — Old Trafford friendly, 2024",
+      caption: "Match day",
     },
     {
       url: "https://images.unsplash.com/photo-1486286701208-1d58e9338013?auto=format&fit=crop&w=1200&q=80",
-      caption: "Pre-season tour, 2023",
+      caption: "Pre-training warm-up",
     },
     {
       url: "https://images.unsplash.com/photo-1517747614396-d21a78b850e8?auto=format&fit=crop&w=1200&q=80",
-      caption: "Training ground — finishing drills",
-    },
-    {
-      url: "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?auto=format&fit=crop&w=1200&q=80",
-      caption: "Floodlights — League Cup quarter-final",
+      caption: "Finishing drills",
     },
     {
       url: "https://images.pexels.com/photos/14460275/pexels-photo-14460275.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      caption: "Stadium under lights",
+      caption: "Under the floodlights",
     },
     {
       url: "https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=1200&q=80",
-      caption: "Goal celebration — derby day",
+      caption: "The love of the game",
     },
   ],
 };

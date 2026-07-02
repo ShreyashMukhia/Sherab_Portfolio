@@ -70,11 +70,11 @@ export const Hero = () => {
             <img
               src={PLAYER.heroImage}
               alt="Athlete portrait"
-              className="w-full h-full object-cover"
+              className="w-full h-full object-cover object-top"
             />
             <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between text-white font-display font-bold uppercase text-xs tracking-widest mix-blend-difference">
-              <span>EST. 2014</span>
-              <span>UK / EU</span>
+              <span>KICKSTART FC</span>
+              <span>INDIA</span>
             </div>
           </div>
         </motion.div>
