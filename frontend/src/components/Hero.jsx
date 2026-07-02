@@ -27,9 +27,10 @@ export const Hero = () => {
 
           <h1
             data-testid="hero-name"
+            aria-label={`${PLAYER.firstName} ${PLAYER.lastName}.`}
             className="font-display font-black uppercase leading-[0.92] tracking-tighter text-[16vw] sm:text-[14vw] md:text-[10vw] lg:text-[8.5vw]"
           >
-            {PLAYER.firstName}
+            {PLAYER.firstName}{" "}
             <br />
             <span className="text-[#e63946]">{PLAYER.lastName}.</span>
           </h1>

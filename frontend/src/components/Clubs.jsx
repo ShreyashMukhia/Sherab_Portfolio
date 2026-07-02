@@ -13,7 +13,7 @@ export const Clubs = () => {
       <SectionHeader
         eyebrow="02 / Clubs & Institutes"
         title="The Pitches I've Called Home"
-        description="Every badge tells a story — academies, reserves and first teams across England and Europe."
+        description="Every badge tells a story — from the hills of Darjeeling to India's top divisions."
         testId="clubs-header"
       />
 

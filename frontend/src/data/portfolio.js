@@ -1,11 +1,11 @@
 export const PLAYER = {
-  firstName: "Alex",
-  lastName: "Carter",
+  firstName: "Sherab",
+  lastName: "Tamang",
   position: "Forward",
   number: "9",
   tagline:
-    "A clinical forward with a relentless work ethic — built in academies, refined on the pitch.",
-  bio: "Eight years competing across academy, semi-pro and reserve leagues. Known for off-ball movement, first-touch finishing and pace down the channels. Currently scouting opportunities at U23 / first-team level.",
+    "A clinical forward with a relentless work ethic — built in the hills of Darjeeling, refined on the pitch.",
+  bio: "Years competing across academies and clubs. Known for off-ball movement, first-touch finishing and pace down the channels. Currently plying his trade at Kickstart FC.",
   stats: [
     { label: "Appearances", value: "182" },
     { label: "Goals", value: "94" },
@@ -15,9 +15,9 @@ export const PLAYER = {
   heroImage:
     "https://images.unsplash.com/photo-1551958219-acbc608c6377?auto=format&fit=crop&w=1200&q=80",
   contact: {
-    email: "alex.carter@example.com",
-    phone: "+1 (555) 014-2298",
-    location: "Manchester, UK",
+    email: "sherabtamang@gmail.com",
+    phone: "+91 8250994365",
+    location: "Karnataka, India",
     socials: [
       { label: "Instagram", url: "https://instagram.com" },
       { label: "Transfermarkt", url: "https://transfermarkt.com" },
@@ -52,52 +52,28 @@ export const EDUCATION = [
 
 export const CLUBS = [
   {
-    name: "Manchester FC",
+    name: "Kickstart FC",
     role: "First Team — Forward",
-    period: "2024 — Present",
-    location: "Manchester, UK",
-    stats: "32 apps · 18 goals",
-    note: "Senior debut at 21. Currently leading the line in a 4-3-3.",
+    period: "2023 — Present",
+    location: "Bengaluru, Karnataka",
+    stats: "Current Club",
+    note: "Currently leading the line for Kickstart FC in the I-League 2 / Bangalore Super Division.",
   },
   {
-    name: "Riverside United U23",
-    role: "Reserve Squad",
-    period: "2022 — 2024",
-    location: "Liverpool, UK",
-    stats: "58 apps · 31 goals",
-    note: "Top scorer in the Premier League 2 — Division 2 (2023/24).",
+    name: "Falcon FC",
+    role: "Senior Squad",
+    period: "2021 — 2023",
+    location: "West Bengal, India",
+    stats: "Senior Team",
+    note: "Broke into the senior side and became a consistent goal-threat during the CFL campaigns.",
   },
   {
-    name: "Northbridge Academy",
-    role: "Scholar",
-    period: "2020 — 2022",
-    location: "Leeds, UK",
-    stats: "44 apps · 26 goals",
-    note: "Quarter-final run in the FA Youth Cup. Voted Player of the Year.",
-  },
-  {
-    name: "Eastside FC Youth",
-    role: "U16 — U18",
-    period: "2017 — 2020",
-    location: "Birmingham, UK",
-    stats: "48 apps · 19 goals",
-    note: "First professional academy contract at age 15.",
-  },
-  {
-    name: "Iberia Football Institute",
-    role: "Summer Programme",
-    period: "Summer 2019",
-    location: "Valencia, Spain",
-    stats: "Elite Camp",
-    note: "Trained alongside La Liga academy prospects under UEFA-A coaches.",
-  },
-  {
-    name: "City Juniors FC",
-    role: "Grassroots",
-    period: "2014 — 2017",
-    location: "Manchester, UK",
+    name: "Darjeeling Football Association",
+    role: "Youth & Development",
+    period: "2017 — 2021",
+    location: "Darjeeling, West Bengal",
     stats: "Where it started",
-    note: "First touch of a competitive ball. County honours at U13 level.",
+    note: "Grassroots and youth development — representing the district across state-level competitions.",
   },
 ];
 

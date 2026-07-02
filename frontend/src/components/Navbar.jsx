@@ -34,7 +34,7 @@ export const Navbar = () => {
           data-testid="brand-logo"
           className="font-display font-black tracking-tighter text-lg md:text-xl uppercase"
         >
-          AC<span className="text-[#e63946]">.</span>09
+          ST<span className="text-[#e63946]">.</span>09
         </a>
 
         <nav className="hidden md:flex items-center gap-8">
