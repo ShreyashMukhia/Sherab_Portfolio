@@ -32,7 +32,7 @@ export const Contact = () => {
     setSubmitting(true);
     try {
       await axios.post(`${API}/contact`, form);
-      toast.success("Message sent. Alex will get back to you shortly.");
+      toast.success(`Message sent. ${PLAYER.firstName} will get back to you shortly.`);
       setForm({ name: "", email: "", subject: "", message: "" });
     } catch (err) {
       const detail =
