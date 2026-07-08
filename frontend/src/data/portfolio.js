@@ -28,25 +28,32 @@ export const PLAYER = {
 
 export const EDUCATION = [
   {
-    years: "Present",
-    degree: "Football Development Programme",
-    institution: "Kickstart FC Academy",
+    years: "2026",
+    degree: "Class 6",
+    institution: "United International School, Bangalore",
     description:
-      "Full-time training with Kickstart FC — daily technical sessions, small-sided games and match play in Bengaluru.",
+      "Current school — continuing academics alongside training at Kickstart FC.",
   },
   {
-    years: "Ongoing",
-    degree: "Middle School",
-    institution: "Local School, Karnataka",
+    years: "2025",
+    degree: "Class 5",
+    institution: "Vels Global School, Bangalore",
     description:
-      "Balancing academics alongside football training. Strong focus on discipline, teamwork and consistency.",
+      "Moved to Bangalore to be closer to Kickstart FC's football development programme.",
   },
   {
-    years: "Early years",
-    degree: "Grassroots Football",
-    institution: "Darjeeling, West Bengal",
+    years: "2022 — 2024",
+    degree: "Class 2 to Class 4",
+    institution: "Delhi Public School, Siliguri",
     description:
-      "Where it all began — playing on the hillsides of Darjeeling and being introduced to the game.",
+      "Foundation years — balancing schoolwork with early football training in North Bengal.",
+  },
+  {
+    years: "2018 — 2021",
+    degree: "Play Group to Class 1",
+    institution: "Little Bud Montessori School, Dagapur",
+    description:
+      "Where it all began — first classroom and first taste of the game.",
   },
 ];
 
