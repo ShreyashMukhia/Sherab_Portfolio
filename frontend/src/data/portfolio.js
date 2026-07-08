@@ -13,7 +13,7 @@ export const PLAYER = {
     { label: "Jersey", value: "09" },
   ],
   heroImage:
-    "https://customer-assets.emergentagent.com/job_football-highlights-15/artifacts/dolzm2gl_b18fbb5d-79d9-47f6-a03e-a70185349765.jpg",
+    "https://customer-assets.emergentagent.com/job_football-highlights-15/artifacts/yhyf3b7h_IMG_5276.jpg",
   contact: {
     email: "sherabtamang@gmail.com",
     phone: "+91 8250994365",
@@ -110,20 +110,20 @@ export const HIGHLIGHTS = {
   ],
   images: [
     {
+      url: "https://customer-assets.emergentagent.com/job_football-highlights-15/artifacts/p2r80tek_da90634c-a9b7-4a98-9b68-4c0d9f1f3b07.jpg",
+      caption: "Match day — team line-up before kickoff",
+    },
+    {
       url: "https://customer-assets.emergentagent.com/job_football-highlights-15/artifacts/dolzm2gl_b18fbb5d-79d9-47f6-a03e-a70185349765.jpg",
       caption: "Cone drills — Kickstart FC training",
     },
     {
-      url: "https://images.pexels.com/photos/159594/soccer-football-player-sport-159594.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      caption: "Match day",
+      url: "https://customer-assets.emergentagent.com/job_football-highlights-15/artifacts/kjoubpih_IMG_4626.webp",
+      caption: "On the training pitch — Bangalore",
     },
     {
-      url: "https://images.unsplash.com/photo-1486286701208-1d58e9338013?auto=format&fit=crop&w=1200&q=80",
-      caption: "Pre-training warm-up",
-    },
-    {
-      url: "https://images.unsplash.com/photo-1517747614396-d21a78b850e8?auto=format&fit=crop&w=1200&q=80",
-      caption: "Finishing drills",
+      url: "https://customer-assets.emergentagent.com/job_football-highlights-15/artifacts/yhyf3b7h_IMG_5276.jpg",
+      caption: "Driving forward with the ball",
     },
     {
       url: "https://images.pexels.com/photos/14460275/pexels-photo-14460275.jpeg?auto=compress&cs=tinysrgb&w=1200",
