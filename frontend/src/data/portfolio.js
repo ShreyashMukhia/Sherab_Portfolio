@@ -87,25 +87,25 @@ export const CLUBS = [
 export const HIGHLIGHTS = {
   videos: [
     {
-      title: "Hat-trick vs Riverside United",
-      meta: "League Match · 2024",
-      src: "https://videos.pexels.com/video-files/3192305/3192305-uhd_2560_1440_30fps.mp4",
+      title: "Match highlights",
+      meta: "Kickstart FC",
+      src: "https://customer-assets.emergentagent.com/job_football-highlights-15/artifacts/2z0d0fx8_ScreenRecording_07-06-2026%2021-26-49_1.mp4",
       poster:
-        "https://images.pexels.com/photos/159594/soccer-football-player-sport-159594.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://customer-assets.emergentagent.com/job_football-highlights-15/artifacts/dolzm2gl_b18fbb5d-79d9-47f6-a03e-a70185349765.jpg",
     },
     {
-      title: "Top 10 Goals — 2023/24 Season",
-      meta: "Season compilation",
-      src: "https://videos.pexels.com/video-files/4124388/4124388-hd_1920_1080_30fps.mp4",
+      title: "On the ball",
+      meta: "Kickstart FC training",
+      src: "https://customer-assets.emergentagent.com/job_football-highlights-15/artifacts/nxr36d1k_ScreenRecording_07-13-2026%2019-07-30_1.mp4",
       poster:
-        "https://images.pexels.com/photos/14460275/pexels-photo-14460275.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        "https://customer-assets.emergentagent.com/job_football-highlights-15/artifacts/yhyf3b7h_IMG_5276.jpg",
     },
     {
-      title: "Long Range Strike vs Northbridge",
-      meta: "Cup Run · 2023",
-      src: "https://videos.pexels.com/video-files/3196291/3196291-uhd_2560_1440_25fps.mp4",
+      title: "In action",
+      meta: "Match play",
+      src: "https://customer-assets.emergentagent.com/job_football-highlights-15/artifacts/frc70zt0_ScreenRecording_07-13-2026%2019-06-17_1.mp4",
       poster:
-        "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?auto=format&fit=crop&w=1200&q=80",
+        "https://customer-assets.emergentagent.com/job_football-highlights-15/artifacts/kjoubpih_IMG_4626.webp",
     },
   ],
   images: [
@@ -120,14 +120,6 @@ export const HIGHLIGHTS = {
     {
       url: "https://customer-assets.emergentagent.com/job_football-highlights-15/artifacts/kjoubpih_IMG_4626.webp",
       caption: "On the training pitch — Bangalore",
-    },
-    {
-      url: "https://images.pexels.com/photos/14460275/pexels-photo-14460275.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      caption: "Under the floodlights",
-    },
-    {
-      url: "https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=1200&q=80",
-      caption: "The love of the game",
     },
   ],
 };
