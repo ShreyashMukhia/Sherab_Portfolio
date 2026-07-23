@@ -91,7 +91,22 @@ export const Contact = () => {
                   className="mt-1 block font-display text-xl md:text-2xl font-semibold tracking-tight hover:text-[#e63946] transition-colors"
                 >
                   {PLAYER.contact.phone}
+                  <span className="ml-2 align-middle text-[10px] font-semibold uppercase tracking-[0.25em] text-[#e63946] bg-[#e63946]/10 px-2 py-0.5 rounded-sm">
+                    Primary
+                  </span>
                 </a>
+                {PLAYER.contact.phoneSecondary && (
+                  <a
+                    href={`tel:${PLAYER.contact.phoneSecondary.replace(/\s/g, "")}`}
+                    data-testid="contact-info-phone-secondary"
+                    className="mt-2 block font-display text-lg md:text-xl font-medium tracking-tight text-neutral-300 hover:text-[#e63946] transition-colors"
+                  >
+                    {PLAYER.contact.phoneSecondary}
+                    <span className="ml-2 align-middle text-[10px] font-semibold uppercase tracking-[0.25em] text-neutral-500">
+                      Alt
+                    </span>
+                  </a>
+                )}
               </div>
             </li>
             <li className="flex items-start gap-4" data-testid="contact-info-location">

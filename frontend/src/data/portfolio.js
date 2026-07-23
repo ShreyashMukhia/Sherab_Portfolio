@@ -16,7 +16,8 @@ export const PLAYER = {
     "https://customer-assets.emergentagent.com/job_football-highlights-15/artifacts/dolzm2gl_b18fbb5d-79d9-47f6-a03e-a70185349765.jpg",
   contact: {
     email: "sherabtamang@gmail.com",
-    phone: "+91 8250994365",
+    phone: "+91 8918703077",
+    phoneSecondary: "+91 8250994365",
     location: "Karnataka, India",
     socials: [
       { label: "Instagram", url: "https://instagram.com" },
