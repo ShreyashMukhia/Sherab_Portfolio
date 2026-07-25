@@ -3,7 +3,9 @@ from dotenv import load_dotenv
 from starlette.middleware.cors import CORSMiddleware
 from motor.motor_asyncio import AsyncIOMotorClient
 import os
+import asyncio
 import logging
+import resend
 from pathlib import Path
 from pydantic import BaseModel, Field, ConfigDict, EmailStr
 from typing import List, Optional
@@ -26,6 +28,53 @@ logging.basicConfig(
     format='%(asctime)s - %(name)s - %(levelname)s - %(message)s'
 )
 logger = logging.getLogger(__name__)
+
+# Resend email config
+resend.api_key = os.environ.get('RESEND_API_KEY')
+SENDER_EMAIL = os.environ.get('SENDER_EMAIL', 'onboarding@resend.dev')
+CONTACT_NOTIFY_EMAIL = os.environ.get('CONTACT_NOTIFY_EMAIL')
+
+
+def _build_notification_html(msg) -> str:
+    subject = msg.subject or "(no subject)"
+    return f"""
+    <div style="font-family:Arial,Helvetica,sans-serif;max-width:600px;margin:0 auto;color:#0a0a0a;">
+      <div style="background:#0a0a0a;color:#ffffff;padding:24px 28px;">
+        <h2 style="margin:0;font-size:20px;letter-spacing:1px;text-transform:uppercase;">New Portfolio Enquiry</h2>
+      </div>
+      <table style="width:100%;border-collapse:collapse;margin-top:8px;">
+        <tr><td style="padding:12px 28px;font-size:12px;text-transform:uppercase;letter-spacing:1px;color:#8a8a8a;">From</td></tr>
+        <tr><td style="padding:0 28px 12px;font-size:16px;"><strong>{msg.name}</strong> &lt;{msg.email}&gt;</td></tr>
+        <tr><td style="padding:12px 28px;font-size:12px;text-transform:uppercase;letter-spacing:1px;color:#8a8a8a;">Subject</td></tr>
+        <tr><td style="padding:0 28px 12px;font-size:16px;">{subject}</td></tr>
+        <tr><td style="padding:12px 28px;font-size:12px;text-transform:uppercase;letter-spacing:1px;color:#8a8a8a;">Message</td></tr>
+        <tr><td style="padding:0 28px 24px;font-size:15px;line-height:1.6;white-space:pre-wrap;">{msg.message}</td></tr>
+      </table>
+      <div style="border-top:1px solid #e5e5e5;padding:16px 28px;font-size:12px;color:#8a8a8a;">
+        Sent from the Sherab Tamang portfolio contact form.
+      </div>
+    </div>
+    """
+
+
+async def _send_contact_notification(msg) -> None:
+    """Send an email notification for a new contact message. Best-effort; never blocks the API response."""
+    if not resend.api_key or not CONTACT_NOTIFY_EMAIL:
+        logger.warning("Resend not configured (missing RESEND_API_KEY or CONTACT_NOTIFY_EMAIL); skipping email.")
+        return
+    params = {
+        "from": SENDER_EMAIL,
+        "to": [CONTACT_NOTIFY_EMAIL],
+        "reply_to": msg.email,
+        "subject": f"New enquiry from {msg.name}" + (f" — {msg.subject}" if msg.subject else ""),
+        "html": _build_notification_html(msg),
+    }
+    try:
+        result = await asyncio.to_thread(resend.Emails.send, params)
+        logger.info(f"Contact notification email sent: {result.get('id') if isinstance(result, dict) else result}")
+    except Exception:
+        logger.exception("Failed to send contact notification email")
+
 
 
 # ---------- Models ----------
@@ -88,6 +137,8 @@ async def create_contact_message(payload: ContactMessageCreate):
         doc = msg.model_dump()
         doc['created_at'] = doc['created_at'].isoformat()
         await db.contact_messages.insert_one(doc)
+        # Fire off the notification email (best-effort, doesn't block success)
+        await _send_contact_notification(msg)
         return msg
     except Exception:
         logger.exception("Failed to save contact message")
